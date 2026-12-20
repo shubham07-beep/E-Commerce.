@@ -1,0 +1,5 @@
+target/
+ecommerce.db
+ecommerce.db-shm
+ecommerce.db-wal
+uploads/
